@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Presentación GitHub Cyberpunk</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <canvas id="particle-canvas" aria-hidden="true"></canvas>
+  <div class="grid-overlay" aria-hidden="true"></div>
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <main class="presentation" role="main" aria-label="Presentación sobre GitHub">
+    <section class="slide active" data-slide="1">
+      <div class="slide-frame center">
+        <h1 class="neon-title flicker">GitHub</h1>
+        <p class="subtitle">La Plataforma de Desarrollo Colaborativo Más Grande del Mundo</p>
+        <div class="badge-row">
+          <span class="badge">Open Source</span>
+          <span class="badge">100M+ Developers</span>
+          <span class="badge">420M+ Repositorios</span>
+        </div>
+        <div class="presented-by">
+          <p>Presentado por:</p>
+          <p>Paula Pachon Vargas - Christian Eduardo Bernal - Eyme Mariana Cubillos - Angel Esteban Guzman</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide" data-slide="2">
+      <div class="slide-frame git-slide-frame">
+        <h2>¿Qué es Git?</h2>
+        <blockquote>
+          Git es un sistema de control de versiones distribuido que permite registrar cambios en un proyecto, trabajar en equipo y recuperar versiones anteriores del código. Funciona de manera local, mantiene un historial completo y usa ramas para desarrollar nuevas funcionalidades sin afectar la versión principal.
+        </blockquote>
+        <div class="card-grid cols-3">
+          <article class="card">
+            <h3>Sistema Distribuido</h3>
+            <ul>
+              <li>Cada desarrollador tiene copia completa del historial.</li>
+              <li>Funciona sin servidor central.</li>
+              <li>Permite trabajar offline.</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Creado en 2005</h3>
+            <ul>
+              <li>Linus Torvalds lo creó para el kernel de Linux tras ruptura con BitKeeper.</li>
+              <li>Licencia GPL v2.</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Integridad SHA-1</h3>
+            <ul>
+              <li>Cada commit identificado por hash único.</li>
+              <li>Ningún cambio se puede alterar sin que Git lo detecte.</li>
+              <li>Historial inmutable.</li>
+            </ul>
+          </article>
+        </div>
+        <div class="git-images-row">
+          <img class="slide-image" src="assets/images/Git.png" alt="Ilustración sistema distribuido en Git">
+          <img class="slide-image" src="assets/images/Git_Image.png" alt="Ilustración creación de Git en 2005">
+          <img class="slide-image" src="assets/images/Git_Img.png" alt="Ilustración integridad y hash SHA-1 en Git">
+        </div>
+      </div>
+    </section>
+
+    <section class="slide" data-slide="3">
+      <div class="slide-frame">
+        <h2>¿Qué es GitHub?</h2>
+        <div class="split-layout">
+          <div>
+            <p class="lead">
+              GitHub es una plataforma web fundada en 2008 por Tom Preston-Werner, Chris Wanstrath, P.J. Hyett y Scott Chacon; adquirida por Microsoft en 2018 por 7.500 millones de dólares; no es solo almacenamiento sino plataforma completa de colaboración, automatización y despliegue.
+            </p>
+            <ul class="feature-list">
+              <li>Pull Requests</li>
+              <li>Issues &amp; Projects</li>
+              <li>GitHub Actions</li>
+              <li>GitHub Pages</li>
+              <li>Copilot IA</li>
+              <li>Marketplace</li>
+            </ul>
+          </div>
+          <div class="stats-grid">
+            <article class="stat-card"><span>100M+</span><small>Desarrolladores</small></article>
+            <article class="stat-card"><span>420M+</span><small>Repositorios</small></article>
+            <article class="stat-card"><span>4M+</span><small>Organizaciones</small></article>
+            <article class="stat-card"><span>90%</span><small>Empresas Fortune 100 lo usan</small></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide" data-slide="4">
+      <div class="slide-frame">
+        <h2>Git vs GitHub</h2>
+        <div class="versus-layout">
+          <article class="card git-card">
+            <h3>GIT</h3>
+            <ul>
+              <li>Herramienta de línea de comandos.</li>
+              <li>Se instala localmente.</li>
+              <li>Gestiona versiones de archivos.</li>
+              <li>Maneja ramas/branches.</li>
+              <li>Funciona sin internet.</li>
+              <li>Software libre GPL v2.</li>
+              <li>Creado por Linus Torvalds.</li>
+            </ul>
+          </article>
+          <div class="vs-badge">VS</div>
+          <article class="card github-card">
+            <h3>GITHUB</h3>
+            <ul>
+              <li>Plataforma web en la nube.</li>
+              <li>Aloja repositorios remotos.</li>
+              <li>Colaboración entre equipos.</li>
+              <li>Revisión de código con Pull Requests.</li>
+              <li>Requiere internet.</li>
+              <li>Modelo freemium gratis+Pro.</li>
+              <li>Adquirido por Microsoft 2018.</li>
+            </ul>
+          </article>
+        </div>
+        <p class="analogy">Git es el motor del carro | GitHub es el taller donde colaboras con otros mecánicos</p>
+      </div>
+    </section>
+
+    <section class="slide" data-slide="5">
+      <div class="slide-frame">
+        <h2>Características del Repositorio</h2>
+        <div class="card-grid cols-3">
+          <article class="card"><h3>Repos Públicos y Privados</h3><p>Públicos gratuitos e ilimitados.</p></article>
+          <article class="card"><h3>Branches &amp; Pull Requests</h3><p>Ramas separadas, revisión antes de fusionar, control de calidad.</p></article>
+          <article class="card"><h3>Issues &amp; Project Boards</h3><p>Seguimiento de errores, tareas, tablero Kanban.</p></article>
+          <article class="card"><h3>GitHub Actions CI/CD</h3><p>Automatiza pruebas, builds y despliegues con workflows YAML.</p></article>
+          <article class="card"><h3>Dependabot &amp; Security Alerts</h3><p>Detecta vulnerabilidades, genera PRs de actualización automáticos.</p></article>
+          <article class="card"><h3>GitHub Copilot &amp; IA</h3><p>Sugiere código con IA, revisión colaborativa línea por línea.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide" data-slide="6">
+      <div class="slide-frame">
+        <h2>Ventajas y Desventajas</h2>
+        <div class="two-cols">
+          <article class="card pros">
+            <h3>VENTAJAS</h3>
+            <ul>
+              <li>Comunidad más grande del mundo 100M+ devs.</li>
+              <li>GitHub Actions CI/CD nativo y potente.</li>
+              <li>GitHub Pages hosting gratuito.</li>
+              <li>Integración con miles de herramientas (Docker/npm/Jira).</li>
+              <li>Copilot IA para autocompletar.</li>
+              <li>Marketplace con miles de apps.</li>
+              <li>Seguridad avanzada Dependabot y Code Scanning.</li>
+              <li>Excelente interfaz y UX.</li>
+            </ul>
+          </article>
+          <article class="card cons">
+            <h3>DESVENTAJAS</h3>
+            <ul>
+              <li>Propiedad de Microsoft con implicaciones de privacidad.</li>
+              <li>Actions limitadas a 2000 min/mes en plan gratuito.</li>
+              <li>Datos almacenados en servidores de EE.UU.</li>
+              <li>No permite self-hosted.</li>
+              <li>Depende de internet.</li>
+              <li>Interfaz compleja para principiantes.</li>
+              <li>Copilot cuesta 10 USD/mes.</li>
+              <li>Historial de caídas del servicio.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide" data-slide="7">
+      <div class="slide-frame">
+        <h2>GitHub vs Competidores</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Criterio</th>
+                <th>GitHub ★</th>
+                <th>GitLab</th>
+                <th>Bitbucket</th>
+                <th>Gitea</th>
+                <th>Forgejo</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Self-hosted</td><td>✗</td><td>✓</td><td>✗</td><td>✓</td><td>✓</td></tr>
+              <tr><td>CI/CD nativo</td><td>GitHub Actions ✓</td><td>GitLab Pipelines ✓</td><td>básico ⚠</td><td>✗</td><td>✗</td></tr>
+              <tr><td>Comunidad</td><td>mayor🥇</td><td>grande🥈</td><td>mediana🥉</td><td>pequeña</td><td>pequeña</td></tr>
+              <tr><td>IA integrada</td><td>GitHub Copilot ✓</td><td>GitLab Duo ✓</td><td>✗</td><td>✗</td><td>✗</td></tr>
+              <tr><td>Open Source</td><td>✗</td><td>parcial ⚠</td><td>✗</td><td>✓</td><td>✓</td></tr>
+              <tr><td>Gratis ilimitado</td><td>parcial ⚠</td><td>✓</td><td>parcial ⚠</td><td>✓</td><td>✓</td></tr>
+              <tr><td>Pages/Hosting</td><td>✓</td><td>✓</td><td>✗</td><td>✗</td><td>✗</td></tr>
+              <tr><td>Marketplace</td><td>miles ✓</td><td>medio ⚠</td><td>básico ⚠</td><td>poco ✗</td><td>poco ✗</td></tr>
+              <tr><td>Seguridad avanzada</td><td>alta ✓</td><td>alta ✓</td><td>media ⚠</td><td>media ⚠</td><td>media ⚠</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="badge-footer">GitHub lidera en comunidad, ecosistema, IA integrada y herramientas para open source</p>
+      </div>
+    </section>
+
+    <section class="slide" data-slide="8">
+      <div class="slide-frame">
+        <h2>Ejercicio Práctico con Node.js</h2>
+        <div class="card-grid cols-2">
+          <article class="card">
+            <h3>Paso 1: Crear repositorio en GitHub</h3>
+            <p>Ir a GitHub.com → New Repository, nombre mi-app-nodejs, marcar Add README y .gitignore Node, visibility Public.</p>
+          </article>
+          <article class="card">
+            <h3>Paso 2: Clonar y configurar</h3>
+            <div class="code-block">
+              <pre><span class="tok-cmd">git clone https://github.com/usuario/mi-app-nodejs.git</span>
+<span class="tok-cmd">cd mi-app-nodejs</span>
+<span class="tok-cmd">npm init -y</span>
+<span class="tok-cmd">npm install express</span></pre>
+            </div>
+          </article>
+          <article class="card">
+            <h3>Paso 3: Crear app.js</h3>
+            <div class="code-block">
+              <pre><span class="tok-key">const</span> express = <span class="tok-fn">require</span>(<span class="tok-str">'express'</span>);
+<span class="tok-key">const</span> app = express();
+app.get(<span class="tok-str">'/'</span>, (req, res) =&gt; res.send(<span class="tok-str">'Hola desde GitHub! 🚀'</span>));
+app.listen(3000, () =&gt; console.log(<span class="tok-str">'Servidor en puerto 3000'</span>));</pre>
+            </div>
+          </article>
+          <article class="card">
+            <h3>Paso 4: Commit y Push</h3>
+            <div class="code-block">
+              <pre><span class="tok-cmd">git add .</span>
+<span class="tok-cmd">git commit -m "feat: agregar servidor Express básico"</span>
+<span class="tok-cmd">git push origin main</span>
+<span class="tok-comment"># Código visible en GitHub y listo para CI/CD</span></pre>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide" data-slide="9">
+      <div class="slide-frame">
+        <h2>GitHub Actions CI/CD</h2>
+        <div class="split-layout">
+          <div>
+            <article class="card">
+              <h3>CI (Integración Continua)</h3>
+              <p>Cada push ejecuta tests y builds automáticamente.</p>
+            </article>
+            <article class="card">
+              <h3>CD (Despliegue Continuo)</h3>
+              <p>Si el build pasa el código se despliega solo.</p>
+            </article>
+            <div class="pipeline">
+              <div class="step">PUSH A GITHUB<br><small>trigger del workflow</small></div>
+              <div class="step">EJECUTAR TESTS<br><small>npm test automático</small></div>
+              <div class="step">BUILD<br><small>compilar y empaquetar</small></div>
+              <div class="step">DEPLOY<br><small>producción automática</small></div>
+            </div>
+          </div>
+          <article class="card">
+            <h3>.github/workflows/ci-cd.yml</h3>
+            <div class="code-block">
+              <pre><span class="tok-key">name:</span> CI/CD Pipeline
+<span class="tok-key">on:</span>
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+<span class="tok-key">jobs:</span>
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - uses: actions/setup-node@v3
+        with:
+          node-version: 18
+      - run: npm install
+      - run: npm test
+      - name: Deploy
+        if: github.ref == 'refs/heads/main'
+        run: echo "Desplegando a producción..."</pre>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide" data-slide="10">
+      <div class="slide-frame center">
+        <h1 class="neon-title">GitHub</h1>
+        <p class="subtitle">// El estándar de la industria</p>
+        <div class="card-grid cols-3">
+          <article class="card">
+            <h3>Comunidad</h3>
+            <p>La red más grande de desarrolladores del mundo</p>
+          </article>
+          <article class="card">
+            <h3>Herramientas</h3>
+            <p>CI/CD, IA, seguridad y colaboración en un solo lugar</p>
+          </article>
+          <article class="card">
+            <h3>Estándar</h3>
+            <p>Referencia obligada para cualquier proyecto de software</p>
+          </article>
+        </div>
+        <p class="endline">github.com · ¡Gracias por su atención!</p>
+      </div>
+    </section>
+  </main>
+
+  <div class="controls">
+    <button id="prevBtn" aria-label="Diapositiva anterior">◀</button>
+    <span id="counter">1 / 10</span>
+    <button id="nextBtn" aria-label="Diapositiva siguiente">▶</button>
+  </div>
+
+  <div class="dots" id="dots" aria-label="Progreso de diapositivas"></div>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
